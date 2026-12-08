@@ -1,0 +1,11 @@
+{
+  "name": "v4：依 reorder-check 建議量逐日調整備貨",
+  "pack": "official",
+  "days": [
+    {"items": [{"name": "招牌鍋貼", "qty": 20, "price": 60}, {"name": "韭菜鍋貼", "qty": 7, "price": 70}, {"name": "豆漿", "qty": 5, "price": 25}, {"name": "紅茶", "qty": 10, "price": 25}], "promoCost": 0},
+    {"items": [{"name": "招牌鍋貼", "qty": 20, "price": 60}, {"name": "韭菜鍋貼", "qty": 7, "price": 70}, {"name": "豆漿", "qty": 8, "price": 25}, {"name": "紅茶", "qty": 10, "price": 25}], "promoCost": 0},
+    {"items": [{"name": "招牌鍋貼", "qty": 33, "price": 60}, {"name": "韭菜鍋貼", "qty": 8, "price": 70}, {"name": "豆漿", "qty": 15, "price": 25}, {"name": "紅茶", "qty": 11, "price": 25}], "promoCost": 0},
+    {"items": [{"name": "招牌鍋貼", "qty": 24, "price": 60}, {"name": "韭菜鍋貼", "qty": 8, "price": 70}, {"name": "豆漿", "qty": 8, "price": 25}, {"name": "紅茶", "qty": 13, "price": 25}], "promoCost": 0},
+    {"items": [{"name": "招牌鍋貼", "qty": 28, "price": 60}, {"name": "韭菜鍋貼", "qty": 9, "price": 70}, {"name": "豆漿", "qty": 10, "price": 25}, {"name": "紅茶", "qty": 16, "price": 25}], "promoCost": 0}
+  ]
+}
